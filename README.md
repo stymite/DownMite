@@ -15,7 +15,8 @@ DownMite saves videos and audio from YouTube, Instagram, TikTok, X (Twitter), Fa
 | | Website | Windows | Android |
 | --- | :---: | :---: | :---: |
 | Download video in the quality you pick | ✓ | ✓ | ✓ |
-| Save as MP3 | ✓ | ✓ | ✓ |
+| Save as MP3, M4A, FLAC, WAV or OGG | ✓ | ✓ | ✓ |
+| Choose the video type (MP4, MKV, MOV and more) | ✓ | ✓ | ✓ |
 | Trim and crop | ✓ | ✓ | ✓ |
 | Find the song in a video | ✓ | ✓ | ✓ |
 | Downloads run on your own device | | ✓ | ✓ |
