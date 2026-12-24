@@ -1,53 +1,59 @@
-# DownMite — Free yt-dlp GUI & Universal Social Media Video Downloader
+# DownMite: free video downloader and song finder
 
-DownMite is a premium, lightweight, and ad-free media downloader that helps you download videos and audio from major social platforms like YouTube, Instagram, Twitter/X, TikTok, Facebook, and LinkedIn. 
+DownMite saves videos and audio from YouTube, Instagram, TikTok, X (Twitter), Facebook and LinkedIn, and tells you which song is playing in them. It is free, has no ads, and never asks you to sign up.
 
-Because of connection and rate limits when running downloads on a cloud server, DownMite has both a Web version and a native Desktop App. They possess different features to optimize your downloading experience.
-
-🔗 **Try it online:** [downmite.vercel.app](https://downmite.vercel.app)
-
----
-
-## Features
-
-1. **Rename Videos:** Change the file name of your video before the download starts.
-2. **Trim Videos:** Trim the video to your desired length to save storage and download time.
-3. **Crop Videos:** Crop the frame size of the video to focus on what matters.
-4. **Music Detection:** Shazam-style audio fingerprinting to identify background songs playing in the video.
-5. **Web PWA for Mobile:** Add DownMite to your mobile home screen (note: Web/PWA downloads are subject to YouTube server proxy limits; a mobile app is coming soon).
-6. **Download History (App Only):** Keep local track of all your past downloads in a simple interface.
-7. **Direct Import/Export (Website Only):** Instantly back up or restore your configuration settings.
-8. **Push Notifications (App Only):** Get notified automatically on your desktop the second your download and conversion finish.
-9. **Multiple Format Support (App Only):** Convert and save downloads in various video and audio formats.
-10. **Easy Cookies Implementation (App Only):** Easily import cookies to bypass YouTube rate-limits, and download age-restricted or private content from YouTube, Instagram, and X.
-11. **Multi-Video Detection:** Automatically detect and download multiple videos from a single Twitter/X post.
-12. **Real-time Stats:** Shows estimated file size and download progress percentage dynamically.
-13. **Auto-Updates:** The desktop application automatically checks for and applies updates on launch.
-14. **Update Broadcasts:** In-app messages sent to all desktop application users for critical announcements and upgrades.
+| Version | Get it |
+| --- | --- |
+| **Website** | [downmite.vercel.app](https://downmite.vercel.app) |
+| **Windows app** | [DownMite.zip](https://github.com/stymite/DownMite/raw/main/DownMite.zip) (password `123`) |
+| **Android app** | [DownMite.apk](https://github.com/stymite/DownMite/raw/main/DownMite.apk) (Android 7 or later, 64-bit phones) |
 
 ---
 
-## How to Install the Desktop App
+## What it does
 
-Because browsers often block `.exe` files to prevent false-positives, the installer is bundled inside a password-protected zip file.
+| | Website | Windows | Android |
+| --- | :---: | :---: | :---: |
+| Download video in the quality you pick | ✓ | ✓ | ✓ |
+| Save as MP3 | ✓ | ✓ | ✓ |
+| Trim and crop | ✓ | ✓ | ✓ |
+| Find the song in a video | ✓ | ✓ | ✓ |
+| Downloads run on your own device | | ✓ | ✓ |
+| Download history | ✓ | ✓ | ✓ |
+| Built-in video and music player | | | ✓ |
+| Folders, sorting and file management | | | ✓ |
+| Share a link straight from another app | | | ✓ |
 
-1. Download the `DownMite.zip` file from this repository.
-2. Extract the ZIP file using standard Windows Explorer (Double-click the ZIP).
-3. Enter the password: **`123`**
-4. Run `DownMite_Setup.exe` to install and launch the application.
-
----
-
-## Technologies Used
-
-* **Frontend:** React, Next.js, Tailwind CSS, Framer Motion
-* **Desktop Shell:** Tauri, Rust
-* **Downloader Engine:** yt-dlp (Python)
-* **Media Processing:** FFmpeg
-* **Music Recognition:** Shazam API / AudD
+The apps are the best choice for YouTube. YouTube limits how much a website's server may download, and the apps use your own connection instead.
 
 ---
 
-## Privacy First
+## Install on Windows
 
-DownMite's desktop and mobile applications run entirely on your own computer. No media is routed through external cloud servers—all extractions, conversions, and downloads occur locally on your machine.
+1. Download [DownMite.zip](https://github.com/stymite/DownMite/raw/main/DownMite.zip).
+2. Double-click it to open it.
+3. Run `DownMite_Setup.exe` and enter the password **`123`**.
+4. If Windows shows a warning, click **More info**, then **Run anyway**. The app is not signed with a paid certificate, so Windows does not know it yet.
+
+## Install on Android
+
+1. Open this page on your phone and download [DownMite.apk](https://github.com/stymite/DownMite/raw/main/DownMite.apk).
+2. Open the downloaded file.
+3. If Android asks, choose **Allow from this source**, then **Install**.
+
+To download a video, tap **Share** in YouTube, TikTok or any other app and pick DownMite.
+
+---
+
+## Privacy
+
+The Windows and Android apps download straight from the video's site to your device. Your videos do not pass through a DownMite server. To name a song, the apps send a short sample or fingerprint of the sound to a music recognition service. The website and apps collect basic usage statistics; see the [privacy page](https://downmite.vercel.app/privacy).
+
+## Built with
+
+- **Website:** Next.js, React, Tailwind CSS, Node.js
+- **Windows app:** Tauri, Rust
+- **Android app:** Capacitor, Kotlin, Python
+- **Downloads:** [yt-dlp](https://github.com/yt-dlp/yt-dlp) and [FFmpeg](https://ffmpeg.org)
+
+Please download only videos you own or have permission to save.
