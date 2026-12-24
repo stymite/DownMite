@@ -1,10 +1,10 @@
 # DownMite: free video downloader and song finder
 
-DownMite saves videos and audio from YouTube, Instagram, TikTok, X (Twitter), Facebook and LinkedIn, and tells you which song is playing in them. It is free, has no ads, and never asks you to sign up.
+DownMite saves videos and audio from YouTube, Instagram, TikTok, X (Twitter), Facebook and LinkedIn, and tells you which song is playing in them. It is free and never asks you to sign up.
 
 | Version | Get it |
 | --- | --- |
-| **Website** | [downmite.vercel.app](https://downmite.vercel.app) |
+| **Website** | [www.downmite.xyz](https://www.downmite.xyz) |
 | **Windows app** | [DownMite.zip](https://github.com/stymite/DownMite/raw/main/DownMite.zip) (password `123`) |
 | **Android app** | [DownMite.apk](https://github.com/stymite/DownMite/raw/main/DownMite.apk) (Android 7 or later, 64-bit phones) |
 
@@ -23,6 +23,7 @@ DownMite saves videos and audio from YouTube, Instagram, TikTok, X (Twitter), Fa
 | Built-in video and music player | | | ✓ |
 | Folders, sorting and file management | | | ✓ |
 | Share a link straight from another app | | | ✓ |
+| List of the most downloaded videos | | | ✓ |
 
 The apps are the best choice for YouTube. YouTube limits how much a website's server may download, and the apps use your own connection instead.
 
@@ -47,7 +48,7 @@ To download a video, tap **Share** in YouTube, TikTok or any other app and pick 
 
 ## Privacy
 
-The Windows and Android apps download straight from the video's site to your device. Your videos do not pass through a DownMite server. To name a song, the apps send a short sample or fingerprint of the sound to a music recognition service. The website and apps collect basic usage statistics; see the [privacy page](https://downmite.vercel.app/privacy).
+The Windows and Android apps download straight from the video's site to your device. Your videos do not pass through a DownMite server. To name a song, the apps send a short sample or fingerprint of the sound to a music recognition service. The website and the Windows app collect basic usage statistics. When a download from a public link finishes, only the link is counted for the list of most downloaded videos, which you can switch off in the apps. See the [privacy page](https://www.downmite.xyz/privacy).
 
 ## Built with
 
