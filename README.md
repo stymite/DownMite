@@ -1,6 +1,6 @@
-# DownMite: free video downloader and song finder
+# DownMite: universal video and audio downloader
 
-DownMite saves videos and audio from YouTube, Instagram, TikTok, X (Twitter), Facebook and LinkedIn, and tells you which song is playing in them. It is free and never asks you to sign up.
+DownMite saves videos and audio from YouTube, Instagram, TikTok, X (Twitter), Facebook, LinkedIn, Vimeo, SoundCloud, Twitch and [over 700 more sites](https://www.downmite.xyz/supported-sites), and tells you which song is playing in them. It is free and never asks you to sign up.
 
 | Version | Get it |
 | --- | --- |
@@ -18,6 +18,9 @@ DownMite saves videos and audio from YouTube, Instagram, TikTok, X (Twitter), Fa
 | Save as MP3, M4A, FLAC, WAV or OGG | ✓ | ✓ | ✓ |
 | Choose the video type (MP4, MKV, MOV and more) | ✓ | ✓ | ✓ |
 | Trim and crop | ✓ | ✓ | ✓ |
+| Posts and playlists with many videos | ✓ | ✓ | ✓ |
+| Pause a download and go on later | | ✓ | ✓ |
+| Several downloads at the same time | ✓ | ✓ | ✓ |
 | Find the song in a video | ✓ | ✓ | ✓ |
 | Downloads run on your own device | | ✓ | ✓ |
 | Download history | ✓ | ✓ | ✓ |
