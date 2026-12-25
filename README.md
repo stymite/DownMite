@@ -5,7 +5,7 @@ DownMite saves videos and audio from YouTube, Instagram, TikTok, X (Twitter), Fa
 | Version | Get it |
 | --- | --- |
 | **Website** | [www.downmite.xyz](https://www.downmite.xyz) |
-| **Windows app** | [DownMite.zip](https://github.com/stymite/DownMite/raw/main/DownMite.zip) (password `123`) |
+| **Windows app** | [DownMite_Setup.exe](https://www.downmite.xyz/DownMite_Setup.exe) (Windows 10 or 11, 28 MB) |
 | **Android app** | [DownMite.apk](https://github.com/stymite/DownMite/raw/main/DownMite.apk) (Android 7 or later, 64-bit phones) |
 
 ---
@@ -35,10 +35,10 @@ The apps are the best choice for YouTube. YouTube limits how much a website's se
 
 ## Install on Windows
 
-1. Download [DownMite.zip](https://github.com/stymite/DownMite/raw/main/DownMite.zip).
-2. Double-click it to open it.
-3. Run `DownMite_Setup.exe` and enter the password **`123`**.
-4. If Windows shows a warning, click **More info**, then **Run anyway**. The app is not signed with a paid certificate, so Windows does not know it yet.
+1. Download [DownMite_Setup.exe](https://www.downmite.xyz/DownMite_Setup.exe) and open it.
+2. If Windows shows a warning, click **More info**, then **Run anyway**. The app is not signed with a paid certificate, so Windows does not know it yet.
+
+If your browser stops the download, take [DownMite.zip](https://github.com/stymite/DownMite/raw/main/DownMite.zip) instead. It holds the same installer, and its password is **`123`**.
 
 ## Install on Android
 
