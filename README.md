@@ -53,7 +53,7 @@ To download a video, tap **Share** in YouTube, TikTok or any other app and pick 
 
 ## Privacy
 
-The Windows and Android apps download straight from the video's site to your device. Your videos do not pass through a DownMite server. To name a song, the apps send a short sample or fingerprint of the sound to a music recognition service. The website and the Windows app collect basic usage statistics. When a download from a public link finishes, only the link is counted for the list of most downloaded videos, which you can switch off in the apps. See the [privacy page](https://www.downmite.xyz/privacy).
+The Windows and Android apps download straight from the video's site to your device. Your videos do not pass through a DownMite server. To name a song, the apps send a short sample or fingerprint of the sound to a music recognition service. The website and the Windows app collect basic usage statistics. When a download from a public link finishes, only the link is counted for the list of most downloaded videos. The apps also report how a download ended: the site's name, the kind and size of the file and the app's version, never the title or a file name. One switch in the apps' Settings turns both off. See the [privacy page](https://www.downmite.xyz/privacy).
 
 ## Built with
 
