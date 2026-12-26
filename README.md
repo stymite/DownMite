@@ -26,6 +26,7 @@ DownMite saves videos and audio from YouTube, Instagram, TikTok, X (Twitter), Fa
 | Download history | ✓ | ✓ | ✓ |
 | Built-in video and music player | | | ✓ |
 | Folders, sorting and file management | | | ✓ |
+| Save WhatsApp statuses you have watched | | | ✓ |
 | Share a link straight from another app | | | ✓ |
 | List of the most downloaded videos | | | ✓ |
 
