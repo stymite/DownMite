@@ -45,6 +45,7 @@ The apps are the best choice for YouTube. YouTube limits how much a website's se
 1. Open this page on your phone and download [DownMite.apk](https://github.com/stymite/DownMite/raw/main/DownMite.apk).
 2. Open the downloaded file.
 3. If Android asks, choose **Allow from this source**, then **Install**.
+4. Coming from version 2.11 or older? The new one installs beside it and offers to remove the old one. Saved files stay on the phone.
 
 To download a video, tap **Share** in YouTube, TikTok or any other app and pick DownMite.
 
